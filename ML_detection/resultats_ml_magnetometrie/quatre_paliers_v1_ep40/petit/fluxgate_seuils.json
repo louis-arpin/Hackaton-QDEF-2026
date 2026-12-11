@@ -1,0 +1,25 @@
+{
+  "epoque": 12,
+  "normalisation": [
+    -0.9032354950904846,
+    12.349137426567077
+  ],
+  "tolerance_m": 0.25,
+  "nms_m": 0.2,
+  "seuils": [
+    {
+      "classe": "mines",
+      "seuil": 0.031618766486644745,
+      "rappel_cal": 0.898989898989899,
+      "fa_par_terrain_cal": 235.15625,
+      "objets_cal": 99
+    },
+    {
+      "classe": "debris",
+      "seuil": 0.14706450700759888,
+      "rappel_cal": 0.24770642201834864,
+      "fa_par_terrain_cal": 3.65625,
+      "objets_cal": 218
+    }
+  ]
+}

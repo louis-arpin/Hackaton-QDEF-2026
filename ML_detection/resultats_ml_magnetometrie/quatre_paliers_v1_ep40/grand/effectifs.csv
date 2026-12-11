@@ -1,0 +1,5 @@
+partition,terrains,sans_mine,mines,debris
+train,1024,51,3158,6739
+selection,96,5,283,552
+calibration,96,5,289,625
+test,256,13,769,1643

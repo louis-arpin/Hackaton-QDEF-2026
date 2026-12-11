@@ -1,0 +1,35 @@
+{
+  "graine": 141733984877,
+  "secours": false,
+  "n_mines": 3,
+  "n_debris": 15,
+  "mines_propres_hybride": [
+    0
+  ],
+  "comptages": [
+    [
+      {
+        "retrouves": 2,
+        "fausses_alertes": 130
+      },
+      {
+        "retrouves": 6,
+        "fausses_alertes": 1
+      }
+    ],
+    [
+      {
+        "retrouves": 3,
+        "fausses_alertes": 182
+      },
+      {
+        "retrouves": 2,
+        "fausses_alertes": 4
+      }
+    ]
+  ],
+  "graines_simulees": [
+    141733984877
+  ],
+  "indice_de_recherche": 0
+}

@@ -1,0 +1,42 @@
+{
+  "graine": 1584842996333,
+  "secours": false,
+  "n_mines": 6,
+  "n_debris": 8,
+  "mines_propres_hybride": [
+    0
+  ],
+  "comptages": [
+    [
+      {
+        "retrouves": 5,
+        "fausses_alertes": 256
+      },
+      {
+        "retrouves": 3,
+        "fausses_alertes": 4
+      }
+    ],
+    [
+      {
+        "retrouves": 6,
+        "fausses_alertes": 232
+      },
+      {
+        "retrouves": 2,
+        "fausses_alertes": 7
+      }
+    ]
+  ],
+  "graines_simulees": [
+    141733984877,
+    347892415085,
+    554050845293,
+    760209275501,
+    966367705709,
+    1172526135917,
+    1378684566125,
+    1584842996333
+  ],
+  "indice_de_recherche": 7
+}

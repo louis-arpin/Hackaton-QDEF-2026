@@ -1,0 +1,5 @@
+classe,mesure,hybride_moins_fluxgate,bas_95,haut_95
+debris,rappel (points de %),-9.068776628119293,-11.0143258608686,-7.123767012212567
+debris,fausses alertes / terrain,3.140625,2.86318359375,3.421875
+mines,rappel (points de %),-0.26007802340702213,-2.5940735897599456,2.0998756734355553
+mines,fausses alertes / terrain,87.58203125,78.9412109375,96.17978515625
